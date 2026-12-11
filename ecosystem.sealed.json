@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-automotive-digital-twin",
+  "iv": "wonTeZiQGwjPfXtW",
+  "authTag": "9DwpPvU910bJYT-M9LLgwA",
+  "ciphertext": "m6RHgfQsSrUiumH-4RRJsEQ0kW0Cc54QUfLcT-roegDzVNq51kBPzWui3Qnf4N87G9uKvQZXnPeZrDjqE2Vpjr_m5f9kafQOHBvsmS6CN5f4xy-TTdXCs2QtT8j9ZndoHhKdR7bw_IjIW408lSBGuGYNBHLe7_Q7tEyu8PXPSp3LGg-Z8sb3fLFL5Mu7nKy7Rht-YD1X8oNFuMNf6Hs0AKu9OwbSIQLOGyO4v7devAQZjFNBNcwlsPfwL4G12ErCiWMbVCpL4lf_vn5dL7rUX970DdLtKQet6XBfFuL0GhFFkvCbgS5ztqAkag6dpfR1asqsgfvzI43LCXB0ru4i6vYixx3cOFlhZD_1q2zBBoIC4yQefxTlv_R1ZPvAzyiCLFsHBDxFu_Aak20FqXJfvQwttxGd_b6IXqUEyaP5h8ZrOymCGPSkKKNUxAnCTEaHs0ngwmBkSTOje5AiOjHSW0r1PVPw56qPl08gtLEYdjQ4gkl6XPqrL-P258aRKGR0y-LXVt3satHlltxJelstHbZ-AsA4DrGYHk1F6Y6x2pi2VWtCXIiPWtU7kTZyXpxsLaMpuPLZDeqHgS8esfscV_MuqAmlPQ2i0MchjGBYtzdoOi_fBIsnka_qU7221jhPFZ-ShJzOS9kuxBpVeV7jGoxmTCjbIUNz6BfgK-zwIdROJF6_GmJVvvy3-p93rQpJG0s_M1xhsGqIMz2YkF7vC7-LaWOy29vS5fEWzUc9owMI_f_U_LyBJjUnHoAo6WNU7ij-wCu4Bw",
+  "encryptedAt": "2026-12-11T05:16:19.509Z"
+}
